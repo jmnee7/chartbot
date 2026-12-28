@@ -1,52 +1,4 @@
 {
-  "2026-12-27 17:00:00": {
-    "_processed_at": "2026-12-27T17:00:41.694756",
-    "melon_top100": [
-      {
-        "rank": null,
-        "timestamp": "2026-12-27 17:00:00",
-        "chart_type": "TOP100"
-      }
-    ],
-    "melon_hot100": [
-      {
-        "rank": 43,
-        "timestamp": "2026-12-27 17:00",
-        "chart_type": "HOT100"
-      }
-    ],
-    "melon": [
-      {
-        "rank": 43,
-        "timestamp": "2026-12-27 17:00",
-        "chart_type": "HOT100"
-      }
-    ],
-    "genie": [
-      {
-        "rank": null,
-        "timestamp": "2026-12-27 17:00:00"
-      }
-    ],
-    "bugs": [
-      {
-        "rank": null,
-        "timestamp": "2026-12-27 17:00:00"
-      }
-    ],
-    "vibe": [
-      {
-        "rank": null,
-        "timestamp": "2026-12-27 17:00:00"
-      }
-    ],
-    "flo": [
-      {
-        "rank": null,
-        "timestamp": "2026-12-27 17:00:00"
-      }
-    ]
-  },
   "2026-12-27 18:00:00": {
     "_processed_at": "2026-12-27T18:00:41.654318",
     "melon_top100": [
@@ -1148,6 +1100,54 @@
       {
         "rank": null,
         "timestamp": "2026-12-28 16:00:00"
+      }
+    ]
+  },
+  "2026-12-28 17:00:00": {
+    "_processed_at": "2026-12-28T17:00:37.572214",
+    "melon_top100": [
+      {
+        "rank": null,
+        "timestamp": "2026-12-28 17:00:00",
+        "chart_type": "TOP100"
+      }
+    ],
+    "melon_hot100": [
+      {
+        "rank": 38,
+        "timestamp": "2026-12-28 17:00",
+        "chart_type": "HOT100"
+      }
+    ],
+    "melon": [
+      {
+        "rank": 38,
+        "timestamp": "2026-12-28 17:00",
+        "chart_type": "HOT100"
+      }
+    ],
+    "genie": [
+      {
+        "rank": null,
+        "timestamp": "2026-12-28 17:00:00"
+      }
+    ],
+    "bugs": [
+      {
+        "rank": null,
+        "timestamp": "2026-12-28 17:00:00"
+      }
+    ],
+    "vibe": [
+      {
+        "rank": null,
+        "timestamp": "2026-12-28 17:00:00"
+      }
+    ],
+    "flo": [
+      {
+        "rank": null,
+        "timestamp": "2026-12-28 17:00:00"
       }
     ]
   }
